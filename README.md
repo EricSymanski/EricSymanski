@@ -1,62 +1,93 @@
 
 # Eric Symanski
 
-### Cybersecurity Student | Aspiring Cybersecurity Professional
+**Cybersecurity | Digital Forensics | Incident Response | Applied Cryptography**
 
-I am a senior at Grand Valley State University pursuing a degree in Cybersecurity with a minor in Computer Science, with an anticipated graduation in April 2027.
+## About Me
 
-My interest in cybersecurity stems from a passion for protecting personal information, investigating security incidents, and understanding how systems can be made more secure.
+I am a cybersecurity student at Grand Valley State University pursuing a minor in Computer Science, with an anticipated graduation date of April 2027.
 
-I bring over a decade of customer service experience, hands-on enterprise IT experience, and a growing technical background in cybersecurity.
+My interests include digital forensics, malware analysis, incident response, vulnerability management, secure software engineering, and data privacy.
 
-## Areas of Interest
+I am passionate about developing practical cybersecurity solutions, understanding emerging threats, and protecting sensitive information through responsible security practices.
 
-- Digital Forensics
-- Malware Analysis and Reverse Engineering
-- Incident Response
-- Vulnerability Management
-- Security Operations
-- Applied Cryptography
-- Data Privacy and Protection
-- Secure Software Engineering
+My professional background combines technical problem-solving, customer service, communication, and experience working in fast-paced environments.
 
 ## Technical Skills
 
-| Category | Technologies and Skills |
-|---|---|
-| Programming | Python, C, SQL |
-| Operating Systems | Windows, Linux, Ubuntu |
-| Virtualization | VirtualBox, Docker |
-| Cybersecurity | Vulnerability Analysis, CIS Controls, Security Assessments |
-| Networking | Network Security, VLANs, Wireless Security |
-| Artificial Intelligence | Ollama, Local LLMs, AI-Assisted Development |
-| Development | Flask, Git, GitHub |
+### Cybersecurity
+
+- Digital Forensics
+- Malware Analysis
+- Incident Response
+- Vulnerability Management
+- Network Security
+- Secure Software Engineering
+- CIS Controls
+- Security Compliance
+- Applied Cryptography
+- Data Privacy
+
+### Programming and Technologies
+
+- Python
+- C
+- SQL
+- HTML and CSS
+- Flask
+- Ollama
+- Git and GitHub
+
+### Operating Systems and Environments
+
+- Windows
+- Linux
+- Ubuntu
+- VirtualBox
+- Docker
 
 ## Featured Projects
 
 ### PhishLens — AI Phishing Email Analyzer
 
-A Python-based web application designed to identify suspicious email characteristics, assess phishing risk, and provide actionable security recommendations using heuristic analysis and optional local AI integration.
+A Python-based cybersecurity application designed to identify suspicious email characteristics, assess phishing risk, and provide actionable security recommendations using heuristic analysis and optional local AI integration.
+
+**Project Highlights:**
+
+- Heuristic phishing risk scoring
+- Local AI-generated explanations
+- Privacy-conscious email processing
+- Automated testing and validation
+- Browser-based user interface
+- Technical documentation and architecture design
 
 **Technologies:** Python, Flask, Ollama, Automated Testing
+
+[View PhishLens Project Showcase](https://github.com/EricSymanski/PhishLens-Showcase)
+
+*Source code is maintained privately to protect potential commercial development. Technical demonstrations and selected code walkthroughs are available upon request.*
 
 ### Cybersecurity Capstone — Security Controls Assessment
 
 Contributed to an industry-sponsored cybersecurity assessment involving CIS Controls, security documentation, compliance tracking, and remediation recommendations.
 
-**Skills:** CIS Controls, Risk Management, Security Compliance
+**Skills:** CIS Controls, Risk Management, Security Compliance, Technical Documentation
 
 ### Merkle Hash Tree
 
 An applied cryptography project exploring hash-based data structures and data integrity verification.
 
-**Skills:** Cryptographic Hashing, Data Integrity
+**Skills:** Cryptographic Hashing, Data Integrity, Applied Cryptography
 
 ## Professional Experience
 
 ### Field Support Technician — TEKsystems
 
 Supported an enterprise technology deployment within a healthcare environment, providing end-user technical assistance, troubleshooting, and implementation support.
+
+### Hospitality and Customer Service
+
+Over 12 years of hospitality experience, developing strong communication, leadership, problem-solving, adaptability, and customer service skills.
 
 ## Education
 
@@ -69,13 +100,21 @@ Supported an enterprise technology deployment within a healthcare environment, p
 
 ## Career Objectives
 
-I am currently seeking internship and entry-level opportunities in cybersecurity, security operations, digital forensics, incident response, and information technology.
+I am currently seeking internship and entry-level opportunities in:
+
+- Cybersecurity
+- Security Operations
+- Digital Forensics
+- Incident Response
+- Vulnerability Management
+- Information Technology
 
 My long-term goal is to specialize in digital forensics and malware analysis while developing practical tools that help organizations investigate and respond to security threats.
 
 ## Connect With Me
 
 - [LinkedIn](https://www.linkedin.com/in/eric-symanski/)
+- [GitHub Portfolio](https://github.com/EricSymanski)
 - Location: Grand Rapids, Michigan
 
 ---
