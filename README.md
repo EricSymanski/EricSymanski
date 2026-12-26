@@ -73,11 +73,23 @@ Contributed to an industry-sponsored cybersecurity assessment involving CIS Cont
 
 **Skills:** CIS Controls, Risk Management, Security Compliance, Technical Documentation
 
-### Merkle Hash Tree
 
-An applied cryptography project exploring hash-based data structures and data integrity verification.
+### Merkle Hash Tree — File Integrity Verification
 
-**Skills:** Cryptographic Hashing, Data Integrity, Applied Cryptography
+A Python implementation of a binary Merkle hash tree demonstrating cryptographic hashing, file integrity verification, and modification detection.
+
+**Project Highlights:**
+
+- Binary Merkle tree construction
+- Cryptographic file hashing
+- Verified file modification detection
+- Reproducible integrity testing
+- Documented SHA-1 security limitations
+- Standard-library implementation with no external dependencies
+
+**Skills:** Python, Applied Cryptography, Cryptographic Hashing, Data Integrity
+
+[View Merkle Hash Tree Project](https://github.com/EricSymanski/Merkle-Hash-Tree)
 
 ## Professional Experience
 
